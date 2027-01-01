@@ -99,6 +99,6 @@ resource "cloudflare_dns_record" "vaultwarden" {
   name    = "vault"
   ttl     = 1
   type    = "CNAME"
-  content = "ghs.googlehosted.com."
+  content = "ghs.googlehosted.com"
   zone_id = local.cloudflare_zone_id
 }
